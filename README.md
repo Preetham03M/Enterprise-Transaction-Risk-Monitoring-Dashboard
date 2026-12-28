@@ -55,19 +55,19 @@ Comparing counts with rates separates high-volume segments from genuinely higher
 
 ### Executive Dashboard
 
-![Executive Dashboard](Images/Page1%20Executive%20Dashboard.png)
+![Executive Dashboard](Images/Screenshot-1.png)
 
 ### Detailed Analysis
 
-![Detailed Analysis](Images/Page2%20Detailed%20Analysis.png)
+![Detailed Analysis](Images/Screenshot-2.png)
 
 ### Pattern Analysis
 
-![Pattern Analysis](Images/Page3%20Money%20Laundering%20Pattern%20Analysis.png)
+![Pattern Analysis](Images/Screenshot-3.png)
 
 ### Risk Investigation
 
-![Risk Investigation](Images/Page4%20Risk%20Investigation.png)
+![Risk Investigation](Images/Screenshot-4.png)
 
 ## Data model
 
