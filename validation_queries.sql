@@ -1,5 +1,3 @@
-
-
 -- 1. Overall KPI check
 SELECT
     COUNT(*) AS total_transactions,
